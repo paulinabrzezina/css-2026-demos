@@ -12,14 +12,8 @@
   <header class="topic"><b>5</b><code>column-rule &amp; row-rule</code></header>
   <p class="info"><span class="support">Works in: Chrome 149+</span><span>Drag the Width slider. The lines stay in the gaps.</span><span class="warn" data-supports="row-rule: 2px dashed red" hidden>Your browser doesn't support this yet, so the bottom panel looks like the top one.</span><a href="../">All demos</a></p>
   <label class="controls">Width <input type="range" min="380" max="880" value="600" data-var="--w" data-unit="px"></label>
-  <section class="panel before">
-    <div class="grid"><div class="cell"><b>6</b><span>o'clock</span></div><div class="cell"><b>3</b><span>guests</span></div><div class="cell"><b>12</b><span>cups</span></div><div class="cell"><b>0</b><span>rooms left</span></div><div class="cell"><b>1</b><span>sleepy dormouse</span></div><div class="cell"><b>∞</b><span>refills</span></div></div>
-  </section>
-  <section class="panel after">
-    <div class="grid"><div class="cell"><b>6</b><span>o'clock</span></div><div class="cell"><b>3</b><span>guests</span></div><div class="cell"><b>12</b><span>cups</span></div><div class="cell"><b>0</b><span>rooms left</span></div><div class="cell"><b>1</b><span>sleepy dormouse</span></div><div class="cell"><b>∞</b><span>refills</span></div></div>
-  </section>
-  <aside class="code-view" aria-label="Code">
-    <figure><figcaption>style.css<button type="button" data-copy>Copy</button></figcaption><pre><code><span class="tk-c">/* BEFORE: borders on the items + :nth-child fixes */</span><span class="tk-s">
+  <div class="row"><div class="code">
+  <figure><figcaption>style.css · the old way<button type="button" data-copy>Copy</button></figcaption><pre><code><span class="tk-c">/* BEFORE: borders on the items + :nth-child fixes */</span><span class="tk-s">
 .before .cell </span>{<span class="tk-p">
   border-right</span>:<span class="tk-v"> 2px solid var(--rule)</span>;<span class="tk-p">
   border-bottom</span>:<span class="tk-v"> 2px dashed var(--rule)</span>;
@@ -31,15 +25,22 @@
 
 .before .cell</span>:<span class="tk-s">nth-last-child(-n + 3) </span>{<span class="tk-p">
   border-bottom</span>:<span class="tk-v"> 0</span>;
-}
-
-<span class="tk-c">/* AFTER: CSS 2026 */</span><span class="tk-s">
+}</code></pre></figure>
+</div>
+<section class="panel before">
+    <div class="grid"><div class="cell"><b>6</b><span>o'clock</span></div><div class="cell"><b>3</b><span>guests</span></div><div class="cell"><b>12</b><span>cups</span></div><div class="cell"><b>0</b><span>rooms left</span></div><div class="cell"><b>1</b><span>sleepy dormouse</span></div><div class="cell"><b>∞</b><span>refills</span></div></div>
+  </section></div>
+  <div class="row"><div class="code">
+  <figure><figcaption>style.css · CSS 2026<button type="button" data-copy>Copy</button></figcaption><pre><code><span class="tk-c">/* AFTER: CSS 2026 */</span><span class="tk-s">
 .after .grid </span>{<span class="tk-p">
   gap</span>:<span class="tk-v"> 1rem</span>;<span class="tk-p">
   column-rule</span>:<span class="tk-v"> 2px solid var(--rule)</span>;<span class="tk-p">
   row-rule</span>:<span class="tk-v"> 2px dashed var(--rule)</span>;
 }</code></pre></figure>
-  </aside>
+</div>
+<section class="panel after">
+    <div class="grid"><div class="cell"><b>6</b><span>o'clock</span></div><div class="cell"><b>3</b><span>guests</span></div><div class="cell"><b>12</b><span>cups</span></div><div class="cell"><b>0</b><span>rooms left</span></div><div class="cell"><b>1</b><span>sleepy dormouse</span></div><div class="cell"><b>∞</b><span>refills</span></div></div>
+  </section></div>
   <script src="../shared/stage.js"></script>
 </body>
 </html>

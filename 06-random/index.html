@@ -11,30 +11,31 @@
 <body class="with-code">
   <header class="topic"><b>6</b><code>random()</code></header>
   <p class="info"><span class="support">Works in: Very new, check browser support</span><span>Reload the page. Every star gets new random values.</span><span class="warn" data-supports="left: random(0%, 100%)" hidden>Your browser doesn't support this yet, so the bottom panel looks like the top one.</span><a href="../">All demos</a></p>
-  <section class="panel before">
-    <div class="sky"><i class="star"></i><i class="star"></i><i class="star"></i><i class="star"></i><i class="star"></i><i class="star"></i><i class="star"></i><i class="star"></i><i class="star"></i><i class="star"></i><i class="star"></i><i class="star"></i><i class="star"></i><i class="star"></i><i class="star"></i><i class="star"></i><i class="star"></i><i class="star"></i><i class="star"></i><i class="star"></i><i class="star"></i><i class="star"></i><i class="star"></i><i class="star"></i><i class="star"></i><i class="star"></i><i class="star"></i><i class="star"></i><i class="star"></i><i class="star"></i><i class="star"></i><i class="star"></i><i class="star"></i><i class="star"></i><i class="star"></i><i class="star"></i></div>
-  </section>
-  <section class="panel after">
-    <div class="sky"><i class="star"></i><i class="star"></i><i class="star"></i><i class="star"></i><i class="star"></i><i class="star"></i><i class="star"></i><i class="star"></i><i class="star"></i><i class="star"></i><i class="star"></i><i class="star"></i><i class="star"></i><i class="star"></i><i class="star"></i><i class="star"></i><i class="star"></i><i class="star"></i><i class="star"></i><i class="star"></i><i class="star"></i><i class="star"></i><i class="star"></i><i class="star"></i><i class="star"></i><i class="star"></i><i class="star"></i><i class="star"></i><i class="star"></i><i class="star"></i><i class="star"></i><i class="star"></i><i class="star"></i><i class="star"></i><i class="star"></i><i class="star"></i></div>
-  </section>
-  <aside class="code-view" aria-label="Code">
-    <figure><figcaption>style.css<button type="button" data-copy>Copy</button></figcaption><pre><code><span class="tk-c">/* BEFORE: see before.js */</span>
-
-<span class="tk-c">/* AFTER: CSS 2026 */</span><span class="tk-s">
-.after .star </span>{<span class="tk-p">
-  left</span>:<span class="tk-v"> random(0%, 100%)</span>;<span class="tk-p">
-  top</span>:<span class="tk-v"> random(0%, 100%)</span>;<span class="tk-p">
-  scale</span>:<span class="tk-v"> random(0.4, 1.3)</span>;<span class="tk-p">
-  animation-delay</span>:<span class="tk-v"> random(0s, 3s)</span>;
-}</code></pre></figure>
-    <figure><figcaption>before.js · the old way<button type="button" data-copy>Copy</button></figcaption><pre><code><span class="tk-c">// BEFORE: JavaScript sets a random inline style on every star</span>
+  <div class="row"><div class="code">
+  <figure><figcaption>style.css · the old way<button type="button" data-copy>Copy</button></figcaption><pre><code><span class="tk-c">/* BEFORE: see before.js */</span></code></pre></figure>
+  <figure><figcaption>before.js · the old way<button type="button" data-copy>Copy</button></figcaption><pre><code><span class="tk-c">// BEFORE: JavaScript sets a random inline style on every star</span>
 document.querySelectorAll(<span class="tk-str">".before .star"</span>).forEach((star) =&gt; {
   star.style.left = Math.random() * 100 + <span class="tk-str">"%"</span>;
   star.style.top = Math.random() * 100 + <span class="tk-str">"%"</span>;
   star.style.scale = 0.4 + Math.random() * 0.9;
   star.style.animationDelay = Math.random() * 3 + <span class="tk-str">"s"</span>;
 });</code></pre></figure>
-  </aside>
+</div>
+<section class="panel before">
+    <div class="sky"><i class="star"></i><i class="star"></i><i class="star"></i><i class="star"></i><i class="star"></i><i class="star"></i><i class="star"></i><i class="star"></i><i class="star"></i><i class="star"></i><i class="star"></i><i class="star"></i><i class="star"></i><i class="star"></i><i class="star"></i><i class="star"></i><i class="star"></i><i class="star"></i><i class="star"></i><i class="star"></i><i class="star"></i><i class="star"></i><i class="star"></i><i class="star"></i><i class="star"></i><i class="star"></i><i class="star"></i><i class="star"></i><i class="star"></i><i class="star"></i><i class="star"></i><i class="star"></i><i class="star"></i><i class="star"></i><i class="star"></i><i class="star"></i></div>
+  </section></div>
+  <div class="row"><div class="code">
+  <figure><figcaption>style.css · CSS 2026<button type="button" data-copy>Copy</button></figcaption><pre><code><span class="tk-c">/* AFTER: CSS 2026 */</span><span class="tk-s">
+.after .star </span>{<span class="tk-p">
+  left</span>:<span class="tk-v"> random(0%, 100%)</span>;<span class="tk-p">
+  top</span>:<span class="tk-v"> random(0%, 100%)</span>;<span class="tk-p">
+  scale</span>:<span class="tk-v"> random(0.4, 1.3)</span>;<span class="tk-p">
+  animation-delay</span>:<span class="tk-v"> random(0s, 3s)</span>;
+}</code></pre></figure>
+</div>
+<section class="panel after">
+    <div class="sky"><i class="star"></i><i class="star"></i><i class="star"></i><i class="star"></i><i class="star"></i><i class="star"></i><i class="star"></i><i class="star"></i><i class="star"></i><i class="star"></i><i class="star"></i><i class="star"></i><i class="star"></i><i class="star"></i><i class="star"></i><i class="star"></i><i class="star"></i><i class="star"></i><i class="star"></i><i class="star"></i><i class="star"></i><i class="star"></i><i class="star"></i><i class="star"></i><i class="star"></i><i class="star"></i><i class="star"></i><i class="star"></i><i class="star"></i><i class="star"></i><i class="star"></i><i class="star"></i><i class="star"></i><i class="star"></i><i class="star"></i><i class="star"></i></div>
+  </section></div>
   <script src="before.js"></script>
   <script src="../shared/stage.js"></script>
 </body>

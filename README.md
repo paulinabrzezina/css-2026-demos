@@ -2,7 +2,7 @@
 
 Demos from the video **CSS in 2026: 10 new features I'm most excited about** on Pauline in Codeland.
 
-Each demo shows the old way on top and the new CSS below.
+Each demo shows the old way on top and the new CSS below, with the code next to it.
 
 **[Open the live demos](https://paulinabrzezina.github.io/css-2026-demos/)**
 

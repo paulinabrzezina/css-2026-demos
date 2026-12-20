@@ -12,30 +12,31 @@
   <header class="topic"><b>8</b><code>flex-wrap: balance</code></header>
   <p class="info"><span class="support">Works in: Chrome 150+</span><span>Drag the Width slider and watch the last row.</span><span class="warn" data-supports="flex-wrap: balance" hidden>Your browser doesn't support this yet, so the bottom panel looks like the top one.</span><a href="../">All demos</a></p>
   <label class="controls">Width <input type="range" min="260" max="860" value="660" data-var="--w" data-unit="px"></label>
-  <section class="panel before">
-    <p class="menu-title">Tea menu</p>
-    <ul class="teas"><li>Earl Grey</li><li>Jasmine pearls</li><li>Hatter&rsquo;s oolong</li><li>Unbirthday blend</li><li>Cheshire chai</li><li>Peppermint</li><li>Queen&rsquo;s rose</li><li>Lapsang souchong</li><li>Dormouse chamomile</li><li>Matcha</li></ul>
-  </section>
-  <section class="panel after">
-    <p class="menu-title">Tea menu</p>
-    <ul class="teas"><li>Earl Grey</li><li>Jasmine pearls</li><li>Hatter&rsquo;s oolong</li><li>Unbirthday blend</li><li>Cheshire chai</li><li>Peppermint</li><li>Queen&rsquo;s rose</li><li>Lapsang souchong</li><li>Dormouse chamomile</li><li>Matcha</li></ul>
-  </section>
-  <aside class="code-view" aria-label="Code">
-    <figure><figcaption>style.css<button type="button" data-copy>Copy</button></figcaption><pre><code><span class="tk-c">/* BEFORE: plain wrap (one lonely tea on the last line) */</span><span class="tk-s">
+  <div class="row"><div class="code">
+  <figure><figcaption>style.css · the old way<button type="button" data-copy>Copy</button></figcaption><pre><code><span class="tk-c">/* BEFORE: plain wrap (one lonely tea on the last line) */</span><span class="tk-s">
 .before .teas </span>{<span class="tk-p">
   display</span>:<span class="tk-v"> flex</span>;<span class="tk-p">
   flex-wrap</span>:<span class="tk-v"> wrap</span>;<span class="tk-p">
   gap</span>:<span class="tk-v"> 0.6rem</span>;
-}
-
-<span class="tk-c">/* AFTER: CSS 2026 */</span><span class="tk-s">
+}</code></pre></figure>
+</div>
+<section class="panel before">
+    <p class="menu-title">Tea menu</p>
+    <ul class="teas"><li>Earl Grey</li><li>Jasmine pearls</li><li>Hatter&rsquo;s oolong</li><li>Unbirthday blend</li><li>Cheshire chai</li><li>Peppermint</li><li>Queen&rsquo;s rose</li><li>Lapsang souchong</li><li>Dormouse chamomile</li><li>Matcha</li></ul>
+  </section></div>
+  <div class="row"><div class="code">
+  <figure><figcaption>style.css · CSS 2026<button type="button" data-copy>Copy</button></figcaption><pre><code><span class="tk-c">/* AFTER: CSS 2026 */</span><span class="tk-s">
 .after .teas </span>{<span class="tk-p">
   display</span>:<span class="tk-v"> flex</span>;<span class="tk-p">
   flex-wrap</span>:<span class="tk-v"> wrap</span>;<span class="tk-p">
   gap</span>:<span class="tk-v"> 0.6rem</span>;<span class="tk-p">
   flex-wrap</span>:<span class="tk-v"> balance</span>;
 }</code></pre></figure>
-  </aside>
+</div>
+<section class="panel after">
+    <p class="menu-title">Tea menu</p>
+    <ul class="teas"><li>Earl Grey</li><li>Jasmine pearls</li><li>Hatter&rsquo;s oolong</li><li>Unbirthday blend</li><li>Cheshire chai</li><li>Peppermint</li><li>Queen&rsquo;s rose</li><li>Lapsang souchong</li><li>Dormouse chamomile</li><li>Matcha</li></ul>
+  </section></div>
   <script src="../shared/stage.js"></script>
 </body>
 </html>

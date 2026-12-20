@@ -11,35 +11,36 @@
 <body class="with-code">
   <header class="topic"><b>10</b><code>margin-trim</code></header>
   <p class="info"><span class="support">Works in: Safari, Chrome 155+</span><span>Compare the space at the top and bottom of the two cards.</span><span class="warn" data-supports="margin-trim: block" hidden>Your browser doesn't support this yet, so the bottom panel looks like the top one.</span><a href="../">All demos</a></p>
-  <section class="panel before">
-    <article class="card">
-      <h2>A Mad Tea Party</h2>
-      <p>The table was a large one, but the three were all crowded together at one corner of it.</p>
-      <p>“No room! No room!” they cried out when they saw Alice coming.</p>
-    </article>
-  </section>
-  <section class="panel after">
-    <article class="card">
-      <h2>A Mad Tea Party</h2>
-      <p>The table was a large one, but the three were all crowded together at one corner of it.</p>
-      <p>“No room! No room!” they cried out when they saw Alice coming.</p>
-    </article>
-  </section>
-  <aside class="code-view" aria-label="Code">
-    <figure><figcaption>style.css<button type="button" data-copy>Copy</button></figcaption><pre><code><span class="tk-c">/* BEFORE: reset the first and last child by hand */</span><span class="tk-s">
+  <div class="row"><div class="code">
+  <figure><figcaption>style.css · the old way<button type="button" data-copy>Copy</button></figcaption><pre><code><span class="tk-c">/* BEFORE: reset the first and last child by hand */</span><span class="tk-s">
 .before .card &gt; </span>:<span class="tk-s">first-child </span>{<span class="tk-p">
   margin-block-start</span>:<span class="tk-v"> 0</span>;
 }<span class="tk-s">
 
 .before .card &gt; </span>:<span class="tk-s">last-child </span>{<span class="tk-p">
   margin-block-end</span>:<span class="tk-v"> 0</span>;
-}
-
-<span class="tk-c">/* AFTER: CSS 2026 */</span><span class="tk-s">
+}</code></pre></figure>
+</div>
+<section class="panel before">
+    <article class="card">
+      <h2>A Mad Tea Party</h2>
+      <p>The table was a large one, but the three were all crowded together at one corner of it.</p>
+      <p>“No room! No room!” they cried out when they saw Alice coming.</p>
+    </article>
+  </section></div>
+  <div class="row"><div class="code">
+  <figure><figcaption>style.css · CSS 2026<button type="button" data-copy>Copy</button></figcaption><pre><code><span class="tk-c">/* AFTER: CSS 2026 */</span><span class="tk-s">
 .after .card </span>{<span class="tk-p">
   margin-trim</span>:<span class="tk-v"> block</span>;
 }</code></pre></figure>
-  </aside>
+</div>
+<section class="panel after">
+    <article class="card">
+      <h2>A Mad Tea Party</h2>
+      <p>The table was a large one, but the three were all crowded together at one corner of it.</p>
+      <p>“No room! No room!” they cried out when they saw Alice coming.</p>
+    </article>
+  </section></div>
   <script src="../shared/stage.js"></script>
 </body>
 </html>

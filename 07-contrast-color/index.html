@@ -12,28 +12,8 @@
   <header class="topic"><b>7</b><code>contrast-color()</code></header>
   <p class="info"><span class="support">Works in: All modern browsers</span><span>Pick your own color for the last button.</span><span class="warn" data-supports="color: contrast-color(red)" hidden>Your browser doesn't support this yet, so the bottom panel looks like the top one.</span><a href="../">All demos</a></p>
   <label class="controls">Your color <input type="color" value="#2272a7" data-var="--pick"></label>
-  <section class="panel before">
-    <div class="buttons">
-      <button class="btn sun" style="--bg: #ffd23f">Sun</button>
-      <button class="btn ice" style="--bg: #aff1f6">Ice</button>
-      <button class="btn pink" style="--bg: #e194e5">Rose</button>
-      <button class="btn" style="--bg: #943dc8">Violet</button>
-      <button class="btn" style="--bg: #0c2f45">Night</button>
-      <button class="btn custom" style="--bg: var(--pick)">Your color</button>
-    </div>
-  </section>
-  <section class="panel after">
-    <div class="buttons">
-      <button class="btn sun" style="--bg: #ffd23f">Sun</button>
-      <button class="btn ice" style="--bg: #aff1f6">Ice</button>
-      <button class="btn pink" style="--bg: #e194e5">Rose</button>
-      <button class="btn" style="--bg: #943dc8">Violet</button>
-      <button class="btn" style="--bg: #0c2f45">Night</button>
-      <button class="btn custom" style="--bg: var(--pick)">Your color</button>
-    </div>
-  </section>
-  <aside class="code-view" aria-label="Code">
-    <figure><figcaption>style.css<button type="button" data-copy>Copy</button></figcaption><pre><code><span class="tk-s">.btn </span>{<span class="tk-p">
+  <div class="row"><div class="code">
+  <figure><figcaption>style.css · the old way<button type="button" data-copy>Copy</button></figcaption><pre><code><span class="tk-s">.btn </span>{<span class="tk-p">
   background</span>:<span class="tk-v"> var(--bg)</span>;
 }
 
@@ -44,13 +24,34 @@
 
 .before </span>:<span class="tk-s">is(.sun, .ice, .pink) </span>{<span class="tk-p">
   color</span>:<span class="tk-v"> black</span>;
-}
-
-<span class="tk-c">/* AFTER: CSS 2026 */</span><span class="tk-s">
+}</code></pre></figure>
+</div>
+<section class="panel before">
+    <div class="buttons">
+      <button class="btn sun" style="--bg: #ffd23f">Sun</button>
+      <button class="btn ice" style="--bg: #aff1f6">Ice</button>
+      <button class="btn pink" style="--bg: #e194e5">Rose</button>
+      <button class="btn" style="--bg: #943dc8">Violet</button>
+      <button class="btn" style="--bg: #0c2f45">Night</button>
+      <button class="btn custom" style="--bg: var(--pick)">Your color</button>
+    </div>
+  </section></div>
+  <div class="row"><div class="code">
+  <figure><figcaption>style.css · CSS 2026<button type="button" data-copy>Copy</button></figcaption><pre><code><span class="tk-c">/* AFTER: CSS 2026 */</span><span class="tk-s">
 .after .btn </span>{<span class="tk-p">
   color</span>:<span class="tk-v"> contrast-color(var(--bg))</span>;
 }</code></pre></figure>
-  </aside>
+</div>
+<section class="panel after">
+    <div class="buttons">
+      <button class="btn sun" style="--bg: #ffd23f">Sun</button>
+      <button class="btn ice" style="--bg: #aff1f6">Ice</button>
+      <button class="btn pink" style="--bg: #e194e5">Rose</button>
+      <button class="btn" style="--bg: #943dc8">Violet</button>
+      <button class="btn" style="--bg: #0c2f45">Night</button>
+      <button class="btn custom" style="--bg: var(--pick)">Your color</button>
+    </div>
+  </section></div>
   <script src="../shared/stage.js"></script>
 </body>
 </html>

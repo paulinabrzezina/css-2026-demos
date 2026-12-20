@@ -12,23 +12,24 @@
   <header class="topic"><b>1</b><code>text-fit</code></header>
   <p class="info"><span class="support">Works in: Chrome 150+</span><span>Click a headline and type, or drag the Width slider. Then try text-fit: grow per-line-all.</span><span class="warn" data-supports="text-fit: grow" hidden>Your browser doesn't support this yet, so the bottom panel looks like the top one.</span><a href="../">All demos</a></p>
   <label class="controls">Width <input type="range" min="300" max="880" value="640" data-var="--w" data-unit="px"></label>
-  <section class="panel before">
-    <div class="box"><h1 contenteditable spellcheck="false">Pauline<br>in Codeland</h1></div>
-  </section>
-  <section class="panel after">
-    <div class="box"><h1 contenteditable spellcheck="false">Pauline<br>in Codeland</h1></div>
-  </section>
-  <aside class="code-view" aria-label="Code">
-    <figure><figcaption>style.css<button type="button" data-copy>Copy</button></figcaption><pre><code><span class="tk-c">/* BEFORE: a magic number, tuned for one text */</span><span class="tk-s">
+  <div class="row"><div class="code">
+  <figure><figcaption>style.css · the old way<button type="button" data-copy>Copy</button></figcaption><pre><code><span class="tk-c">/* BEFORE: a magic number, tuned for one text */</span><span class="tk-s">
 .before h1 </span>{<span class="tk-p">
   font-size</span>:<span class="tk-v"> 21cqi</span>;
-}
-
-<span class="tk-c">/* AFTER: CSS 2026 */</span><span class="tk-s">
+}</code></pre></figure>
+</div>
+<section class="panel before">
+    <div class="box"><h1 contenteditable spellcheck="false">Pauline<br>in Codeland</h1></div>
+  </section></div>
+  <div class="row"><div class="code">
+  <figure><figcaption>style.css · CSS 2026<button type="button" data-copy>Copy</button></figcaption><pre><code><span class="tk-c">/* AFTER: CSS 2026 */</span><span class="tk-s">
 .after h1 </span>{<span class="tk-p">
   text-fit</span>:<span class="tk-v"> grow</span>;
 }</code></pre></figure>
-  </aside>
+</div>
+<section class="panel after">
+    <div class="box"><h1 contenteditable spellcheck="false">Pauline<br>in Codeland</h1></div>
+  </section></div>
   <script src="../shared/stage.js"></script>
 </body>
 </html>

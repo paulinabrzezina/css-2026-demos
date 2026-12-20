@@ -4,7 +4,7 @@ document.querySelectorAll("input[data-var]").forEach(input => {
   input.addEventListener("input", set); set();
 });
 
-// Copy buttons in the code view.
+// Copy buttons next to the code.
 document.querySelectorAll("[data-copy]").forEach(btn => btn.addEventListener("click", async () => {
   await navigator.clipboard.writeText(btn.closest("figure").querySelector("code").textContent);
   btn.textContent = "Copied"; setTimeout(() => (btn.textContent = "Copy"), 1500);
