@@ -45,7 +45,8 @@ body.with-code { height: auto; min-height: 100vh; }
 .row > .panel { min-height: 340px; flex: none; }
 .row > .panel:has(.sky) { min-height: 440px; }   /* the night sky needs room for the stars */
 .pair { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; flex: none; }
-.pair .row { grid-template-columns: 1fr; grid-template-rows: auto 600px; }
+.pair { grid-template-rows: auto 600px; }
+.pair .row { grid-template-columns: 1fr; grid-row: span 2; grid-template-rows: subgrid; }   /* both code boxes equally tall */
 .pair .row > .panel { min-height: 0; }
 .code { display: flex; flex-direction: column; gap: 12px; min-width: 0; font: 14px/1.6 "JetBrains Mono", Consolas, monospace; }
 .code figure { margin: 0; border: 1px solid var(--line); border-radius: 14px; background: #0b1020; overflow: hidden; display: flex; flex-direction: column; }
@@ -63,5 +64,6 @@ body.with-code > .controls { margin-left: calc((100% - 18px) * 5 / 11 + 18px); }
   .row, .pair { grid-template-columns: 1fr; }
   body.with-code > .controls { margin-left: 0; }
   .row > .panel { min-height: 380px; }
-  .pair .row { grid-template-rows: auto 520px; }
+  .pair { grid-template-rows: none; }
+  .pair .row { grid-row: auto; grid-template-rows: auto 520px; }
 }
