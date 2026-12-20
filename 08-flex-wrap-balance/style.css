@@ -1,0 +1,14 @@
+/* BEFORE: plain wrap (one lonely tea on the last line) */
+.before .teas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+}
+
+/* AFTER: CSS 2026 */
+.after .teas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  flex-wrap: balance;
+}

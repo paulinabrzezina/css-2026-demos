@@ -1,0 +1,8 @@
+/* Layout of this demo page. The interesting part is in style.css. */
+.panel { display: grid; align-content: center; }
+.box { width: var(--w); container-type: inline-size; padding: 0; border-inline: 2px dashed rgb(175 241 246 / 0.45); }
+h1 { margin: 0; font: 600 44px/1 "Fraunces", serif; outline: none;
+  background: linear-gradient(180deg, #f6d6f8, #e194e5 50%, #943dc8); -webkit-background-clip: text; background-clip: text; color: transparent; }
+body { height: 100vh; }
+.panel { min-height: 0; overflow: hidden; }
+h1 { overflow-wrap: normal; } /* show the overflow instead of breaking words */

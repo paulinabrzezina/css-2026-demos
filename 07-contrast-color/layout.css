@@ -1,0 +1,4 @@
+/* Layout of this demo page. The interesting part is in style.css. */
+.panel { display: grid; align-content: center; }
+.buttons { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+.btn { font: 600 21px "Outfit", sans-serif; padding: 18px 10px; border-radius: 14px; border: 0; color: inherit; }

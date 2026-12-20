@@ -1,0 +1,13 @@
+/* BEFORE: reset the first and last child by hand */
+.before .card > :first-child {
+  margin-block-start: 0;
+}
+
+.before .card > :last-child {
+  margin-block-end: 0;
+}
+
+/* AFTER: CSS 2026 */
+.after .card {
+  margin-trim: block;
+}

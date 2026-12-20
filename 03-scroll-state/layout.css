@@ -1,0 +1,12 @@
+/* Layout of this demo page. The interesting part is in style.css. */
+body { height: 100vh; }
+.pair { flex: 1; min-height: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+.panel { display: flex; min-height: 0; padding: 52px 18px 18px; }
+.phone { flex: 1; overflow-y: auto; scrollbar-width: none; border-radius: 26px; border: 2px solid rgb(175 241 246 / 0.3); background: #071a3c; }
+.phone > header { position: sticky; top: 0; z-index: 1; padding: 18px 20px; font: 600 21px "Fraunces", serif; color: #fff;
+  background: linear-gradient(90deg, #943dc8, #6b3fb8); box-shadow: 0 6px 18px rgb(0 0 0 / 0.35); }
+.phone > header em { font-style: normal; color: var(--pink); }
+.post { margin: 16px; padding: 16px; border-radius: 16px; background: rgb(101 176 211 / 0.1); }
+.post i { display: block; height: 120px; border-radius: 10px; background: linear-gradient(135deg, rgb(148 61 200 / 0.6), rgb(35 130 150 / 0.5)); }
+.post p { height: 14px; margin: 14px 0 0; border-radius: 7px; background: rgb(255 255 255 / 0.18); }
+.post p.s { width: 60%; }

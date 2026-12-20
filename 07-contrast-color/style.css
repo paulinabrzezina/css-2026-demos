@@ -1,0 +1,17 @@
+.btn {
+  background: var(--bg);
+}
+
+/* BEFORE: pick the text color by hand, for every background */
+.before .btn {
+  color: white;
+}
+
+.before :is(.sun, .ice, .pink) {
+  color: black;
+}
+
+/* AFTER: CSS 2026 */
+.after .btn {
+  color: contrast-color(var(--bg));
+}

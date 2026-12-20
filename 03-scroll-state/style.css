@@ -1,0 +1,19 @@
+.phone > header {
+  transition: translate 0.3s;
+}
+
+/* BEFORE: a class added by JavaScript */
+.before .scrolled-down > header {
+  translate: 0 -100%;
+}
+
+/* AFTER: CSS 2026 */
+.after .phone {
+  container-type: scroll-state;
+}
+
+.after .phone > header {
+  @container scroll-state(scrolled: bottom) {
+    translate: 0 -100%;
+  }
+}

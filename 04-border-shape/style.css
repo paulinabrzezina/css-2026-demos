@@ -1,0 +1,35 @@
+/* BEFORE: the tail is two triangles */
+.before .bubble {
+  border: 3px solid var(--pink);
+}
+
+.before .bubble::before,
+.before .bubble::after {
+  content: "";
+  position: absolute;
+  top: 100%;
+  left: 30px;
+  border: 16px solid transparent;
+  border-top: 28px solid var(--pink);
+}
+
+.before .bubble::after {
+  margin: -4px 0 0 5px;
+  border-width: 0 11px;
+  border-top: 20px solid rgb(148 61 200 / 0.35);
+}
+
+/* AFTER: CSS 2026 */
+.after .bubble {
+  border: 3px solid var(--pink);
+  border-shape: shape(
+    from top left,
+    hline to right,
+    vline to calc(100% - 28px),
+    hline to 62px,
+    line to 30px bottom,
+    line to 30px calc(100% - 28px),
+    hline to left,
+    close
+  );
+}

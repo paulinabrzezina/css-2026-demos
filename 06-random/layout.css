@@ -1,0 +1,10 @@
+/* Layout of this demo page. The interesting part is in style.css. */
+.panel { display: flex; }
+.sky { position: relative; flex: 1; border-radius: 14px; overflow: hidden;
+  background: radial-gradient(circle at 30% 20%, rgb(148 61 200 / 0.45), transparent 60%), linear-gradient(#0a1238, #041735); }
+.star { position: absolute; left: 50%; top: 50%; width: 22px; aspect-ratio: 1; translate: -50% -50%;
+  background: radial-gradient(circle, #fff 0 18%, transparent 20%), conic-gradient(from 45deg, transparent 0 0);
+  clip-path: polygon(50% 0, 60% 40%, 100% 50%, 60% 60%, 50% 100%, 40% 60%, 0 50%, 40% 40%);
+  background-color: #fff6c9; filter: drop-shadow(0 0 6px #fff6c9);
+  animation: twinkle 1.6s ease-in-out infinite alternate; }
+@keyframes twinkle { to { opacity: 0.25; scale: 0.6; } }

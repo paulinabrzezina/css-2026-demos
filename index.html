@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CSS in 2026: my top 10 – demos</title>
+  <link rel="stylesheet" href="shared/stage.css">
+  <style>
+    ol { display: grid; gap: 10px; margin: 0; padding: 0; list-style: none; max-width: 820px; }
+    li a { display: flex; gap: 14px; align-items: center; padding: 14px 20px; border-radius: 14px; color: var(--text); text-decoration: none;
+      background: rgb(6 20 50 / 0.72); border: 1px solid var(--line); font: 500 22px "Outfit", sans-serif; }
+    li a:hover { border-color: var(--pink); }
+    li b { color: var(--pink); width: 2ch; } li small { margin-left: auto; color: var(--dim); font-size: 15px; }
+    p { margin: 0; max-width: 820px; color: var(--dim); } p a { color: var(--ice); }
+  </style>
+</head>
+<body>
+  <header class="topic"><b>10</b>CSS in 2026: my top 10</header>
+  <p>Demos from the video “CSS in 2026: 10 new features I'm most excited about”.
+    Each demo shows the old way on top and the new CSS below. The code is in <code>style.css</code> in each folder.
+    All 33 features: <a href="https://chrome.dev/css-wrapped-2026/">CSS Wrapped 2026</a>.</p>
+  <ol>
+    <li><a href="10-margin-trim/"><b>10</b>margin-trim<small>Safari, Chrome 155+</small></a></li>
+    <li><a href="09-alpha/"><b>9</b>alpha()<small>Chrome 152+</small></a></li>
+    <li><a href="08-flex-wrap-balance/"><b>8</b>flex-wrap: balance<small>Chrome 150+</small></a></li>
+    <li><a href="07-contrast-color/"><b>7</b>contrast-color()<small>All modern browsers</small></a></li>
+    <li><a href="06-random/"><b>6</b>random()<small>Very new, check browser support</small></a></li>
+    <li><a href="05-gap-decorations/"><b>5</b>Gap decorations<small>Chrome 149+</small></a></li>
+    <li><a href="04-border-shape/"><b>4</b>border-shape<small>Chrome</small></a></li>
+    <li><a href="03-scroll-state/"><b>3</b>scroll-state(scrolled)<small>Chrome 144+</small></a></li>
+    <li><a href="02-scroll-triggered/"><b>2</b>Scroll-triggered animations<small>Very new, check browser support</small></a></li>
+    <li><a href="01-text-fit/"><b>1</b>text-fit<small>Chrome 150+</small></a></li>
+  </ol>
+</body>
+</html>

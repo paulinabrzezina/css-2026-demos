@@ -1,0 +1,24 @@
+@keyframes pop-in {
+  from { opacity: 0; translate: 0 4rem; scale: 0.85; }
+}
+
+/* BEFORE: JavaScript adds .visible */
+.before .card {
+  opacity: 0;
+  translate: 0 4rem;
+  scale: 0.85;
+  transition: 0.5s ease-out;
+}
+
+.before .card.visible {
+  opacity: 1;
+  translate: 0 0;
+  scale: 1;
+}
+
+/* AFTER: CSS 2026 */
+.after .card {
+  timeline-trigger: --reveal view() entry 50% exit 50%;
+  animation: pop-in 0.5s ease-out both;
+  animation-trigger: --reveal play-forwards play-backwards;
+}

@@ -1,0 +1,9 @@
+/* Layout of this demo page. The interesting part is in style.css. */
+body { height: 100vh; }
+.pair { flex: 1; min-height: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+.panel { display: flex; min-height: 0; padding: 52px 18px 18px; }
+.phone { flex: 1; overflow-y: auto; scrollbar-width: none; border-radius: 26px; border: 2px solid rgb(175 241 246 / 0.3); background: #071a3c; padding: 16px; }
+.card { margin: 0 0 22px; padding: 16px; border-radius: 18px; background: rgb(101 176 211 / 0.12); border: 1px solid rgb(225 148 229 / 0.35); }
+.card i { display: block; height: 150px; border-radius: 12px; background: linear-gradient(135deg, #943dc8, #e194e5 55%, #65b0d3); }
+.card:nth-child(even) i { background: linear-gradient(135deg, #2272a7, #aff1f6 60%, #e194e5); }
+.card h3 { margin: 12px 0 0; font: 600 22px "Fraunces", serif; }

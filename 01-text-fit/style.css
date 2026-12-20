@@ -1,0 +1,9 @@
+/* BEFORE: a magic number, tuned for one text */
+.before h1 {
+  font-size: 21cqi;
+}
+
+/* AFTER: CSS 2026 */
+.after h1 {
+  text-fit: grow;
+}

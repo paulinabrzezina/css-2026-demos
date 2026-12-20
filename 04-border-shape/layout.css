@@ -1,0 +1,6 @@
+/* Layout of this demo page. The interesting part is in style.css. */
+.panel { display: flex; align-items: center; justify-content: center; gap: 48px; }
+.bubble { position: relative; margin: 0 0 30px; padding: 26px 36px; font-size: 32px; font-weight: 500;
+  background: rgb(148 61 200 / 0.35); }
+/* the new bubble shape includes the tail, so it needs room for it */
+.after .bubble { margin-bottom: 0; padding-bottom: 56px; }

@@ -1,0 +1,16 @@
+:root {
+  --brand: #e194e5;
+  --brand-rgb: 225 148 229; /* the same color... again */
+}
+
+/* BEFORE: a second variable with raw channels */
+.before :is(.chip, .link) {
+  background: rgb(var(--brand-rgb) / 25%);
+  border-color: rgb(var(--brand-rgb) / 70%);
+}
+
+/* AFTER: CSS 2026 */
+.after :is(.chip, .link) {
+  background: alpha(from var(--brand) / 25%);
+  border-color: alpha(from var(--brand) / 70%);
+}

@@ -1,0 +1,9 @@
+/* BEFORE: see before.js */
+
+/* AFTER: CSS 2026 */
+.after .star {
+  left: random(0%, 100%);
+  top: random(0%, 100%);
+  scale: random(0.4, 1.3);
+  animation-delay: random(0s, 3s);
+}

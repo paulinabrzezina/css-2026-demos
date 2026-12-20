@@ -1,0 +1,7 @@
+/* Layout of this demo page. The interesting part is in style.css. */
+:root { --rule: rgb(225 148 229 / 0.7); }
+.panel { display: grid; align-content: center; }
+.grid { width: var(--w); display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); }
+.cell { display: grid; padding: 14px 18px; }
+.cell b { font: 600 34px/1.1 "Fraunces", serif; color: var(--ice); }
+.cell span { color: var(--dim); }

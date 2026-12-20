@@ -1,0 +1,5 @@
+/* Layout of this demo page. The interesting part is in style.css. */
+.panel { display: grid; align-content: center; }
+.teas { width: var(--w); margin: 0; padding: 14px; list-style: none; border: 2px dashed rgb(175 241 246 / 0.35); border-radius: 14px; }
+.teas li { padding: 8px 18px; border-radius: 999px; font-size: 19px; font-weight: 500; background: rgb(148 61 200 / 0.45); border: 1px solid rgb(225 148 229 / 0.6); white-space: nowrap; }
+.menu-title { width: var(--w); margin: 0 0 10px; font: 600 24px "Fraunces", serif; color: var(--ice); }

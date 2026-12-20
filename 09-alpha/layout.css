@@ -1,0 +1,6 @@
+/* Layout of this demo page. The interesting part is in style.css. */
+.panel { display: grid; align-content: center; gap: 22px; }
+.chips { display: flex; flex-wrap: wrap; gap: 12px; }
+.chip { padding: 8px 20px; border-radius: 999px; font-size: 20px; font-weight: 500; border: 2px solid rgb(255 255 255 / 0.25); }
+.note { margin: 0; font-size: 19px; color: var(--dim); }
+.link { color: var(--text); font-weight: 600; padding: 4px 14px; border-radius: 8px; border: 2px solid rgb(255 255 255 / 0.25); }

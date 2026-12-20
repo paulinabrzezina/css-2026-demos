@@ -1,0 +1,20 @@
+/* BEFORE: borders on the items + :nth-child fixes */
+.before .cell {
+  border-right: 2px solid var(--rule);
+  border-bottom: 2px dashed var(--rule);
+}
+
+.before .cell:nth-child(3n) {
+  border-right: 0;
+}
+
+.before .cell:nth-last-child(-n + 3) {
+  border-bottom: 0;
+}
+
+/* AFTER: CSS 2026 */
+.after .grid {
+  gap: 1rem;
+  column-rule: 2px solid var(--rule);
+  row-rule: 2px dashed var(--rule);
+}
