@@ -8,13 +8,49 @@
   <link rel="stylesheet" href="layout.css">
   <link rel="stylesheet" href="style.css">
 </head>
-<body>
+<body class="with-code">
   <header class="topic"><b>2</b><code>scroll-triggered animations</code></header>
   <p class="info"><span class="support">Works in: Very new, check browser support</span><span>Scroll down and back up inside both phones.</span><span class="warn" data-supports="animation-trigger: --reveal play-forwards play-backwards" hidden>Your browser doesn't support this yet, so the bottom panel looks like the top one.</span><a href="../">All demos</a></p>
   <main class="pair">
     <section class="panel before"><div class="phone"><article class="card"><i></i><h3>The White Rabbit</h3></article><article class="card"><i></i><h3>Drink Me</h3></article><article class="card"><i></i><h3>Looking Glass</h3></article><article class="card"><i></i><h3>Cheshire Cat</h3></article><article class="card"><i></i><h3>Painting the Roses</h3></article><article class="card"><i></i><h3>The Trial</h3></article><article class="card"><i></i><h3>Mad Tea Party</h3></article><article class="card"><i></i><h3>The Queen's Croquet</h3></article><article class="card"><i></i><h3>Who Are You?</h3></article><article class="card"><i></i><h3>Wonderland</h3></article></div></section>
     <section class="panel after"><div class="phone"><article class="card"><i></i><h3>The White Rabbit</h3></article><article class="card"><i></i><h3>Drink Me</h3></article><article class="card"><i></i><h3>Looking Glass</h3></article><article class="card"><i></i><h3>Cheshire Cat</h3></article><article class="card"><i></i><h3>Painting the Roses</h3></article><article class="card"><i></i><h3>The Trial</h3></article><article class="card"><i></i><h3>Mad Tea Party</h3></article><article class="card"><i></i><h3>The Queen's Croquet</h3></article><article class="card"><i></i><h3>Who Are You?</h3></article><article class="card"><i></i><h3>Wonderland</h3></article></div></section>
   </main>
+  <aside class="code-view" aria-label="Code">
+    <figure><figcaption>style.css<button type="button" data-copy>Copy</button></figcaption><pre><code><span class="tk-a">@keyframes</span><span class="tk-s"> pop-in </span>{<span class="tk-s">
+  from </span>{<span class="tk-p"> opacity</span>:<span class="tk-v"> 0</span>;<span class="tk-p"> translate</span>:<span class="tk-v"> 0 4rem</span>;<span class="tk-p"> scale</span>:<span class="tk-v"> 0.85</span>; }
+}
+
+<span class="tk-c">/* BEFORE: JavaScript adds .visible */</span><span class="tk-s">
+.before .card </span>{<span class="tk-p">
+  opacity</span>:<span class="tk-v"> 0</span>;<span class="tk-p">
+  translate</span>:<span class="tk-v"> 0 4rem</span>;<span class="tk-p">
+  scale</span>:<span class="tk-v"> 0.85</span>;<span class="tk-p">
+  transition</span>:<span class="tk-v"> 0.5s ease-out</span>;
+}<span class="tk-s">
+
+.before .card.visible </span>{<span class="tk-p">
+  opacity</span>:<span class="tk-v"> 1</span>;<span class="tk-p">
+  translate</span>:<span class="tk-v"> 0 0</span>;<span class="tk-p">
+  scale</span>:<span class="tk-v"> 1</span>;
+}
+
+<span class="tk-c">/* AFTER: CSS 2026 */</span><span class="tk-s">
+.after .card </span>{<span class="tk-p">
+  timeline-trigger</span>:<span class="tk-v"> --reveal view() entry 50% exit 50%</span>;<span class="tk-p">
+  animation</span>:<span class="tk-v"> pop-in 0.5s ease-out both</span>;<span class="tk-p">
+  animation-trigger</span>:<span class="tk-v"> --reveal play-forwards play-backwards</span>;
+}</code></pre></figure>
+    <figure><figcaption>before.js · the old way<button type="button" data-copy>Copy</button></figcaption><pre><code><span class="tk-c">// BEFORE: IntersectionObserver toggles a class</span>
+<span class="tk-k">const</span> phone = document.querySelector(<span class="tk-str">".before .phone"</span>);
+
+<span class="tk-k">const</span> observer = <span class="tk-k">new</span> IntersectionObserver((entries) =&gt; {
+  <span class="tk-k">for</span> (<span class="tk-k">const</span> entry <span class="tk-k">of</span> entries) {
+    entry.target.classList.toggle(<span class="tk-str">"visible"</span>, entry.isIntersecting);
+  }
+}, { root: phone, threshold: 0.5 });
+
+phone.querySelectorAll(<span class="tk-str">".card"</span>).forEach((card) =&gt; observer.observe(card));</code></pre></figure>
+  </aside>
   <script src="before.js"></script>
   <script src="../shared/stage.js"></script>
 </body>

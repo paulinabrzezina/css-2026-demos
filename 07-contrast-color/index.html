@@ -8,7 +8,7 @@
   <link rel="stylesheet" href="layout.css">
   <link rel="stylesheet" href="style.css">
 </head>
-<body>
+<body class="with-code">
   <header class="topic"><b>7</b><code>contrast-color()</code></header>
   <p class="info"><span class="support">Works in: All modern browsers</span><span>Pick your own color for the last button.</span><span class="warn" data-supports="color: contrast-color(red)" hidden>Your browser doesn't support this yet, so the bottom panel looks like the top one.</span><a href="../">All demos</a></p>
   <label class="controls">Your color <input type="color" value="#2272a7" data-var="--pick"></label>
@@ -32,6 +32,25 @@
       <button class="btn custom" style="--bg: var(--pick)">Your color</button>
     </div>
   </section>
+  <aside class="code-view" aria-label="Code">
+    <figure><figcaption>style.css<button type="button" data-copy>Copy</button></figcaption><pre><code><span class="tk-s">.btn </span>{<span class="tk-p">
+  background</span>:<span class="tk-v"> var(--bg)</span>;
+}
+
+<span class="tk-c">/* BEFORE: pick the text color by hand, for every background */</span><span class="tk-s">
+.before .btn </span>{<span class="tk-p">
+  color</span>:<span class="tk-v"> white</span>;
+}<span class="tk-s">
+
+.before </span>:<span class="tk-s">is(.sun, .ice, .pink) </span>{<span class="tk-p">
+  color</span>:<span class="tk-v"> black</span>;
+}
+
+<span class="tk-c">/* AFTER: CSS 2026 */</span><span class="tk-s">
+.after .btn </span>{<span class="tk-p">
+  color</span>:<span class="tk-v"> contrast-color(var(--bg))</span>;
+}</code></pre></figure>
+  </aside>
   <script src="../shared/stage.js"></script>
 </body>
 </html>

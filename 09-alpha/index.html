@@ -8,7 +8,7 @@
   <link rel="stylesheet" href="layout.css">
   <link rel="stylesheet" href="style.css">
 </head>
-<body>
+<body class="with-code">
   <header class="topic"><b>9</b><code>alpha()</code></header>
   <p class="info"><span class="support">Works in: Chrome 152+</span><span>Change the brand color. Only the bottom panel follows.</span><span class="warn" data-supports="color: alpha(from red / 50%)" hidden>Your browser doesn't support this yet, so the bottom panel looks like the top one.</span><a href="../">All demos</a></p>
   <label class="controls">Brand color <input type="color" value="#e194e5" data-var="--brand"></label>
@@ -20,6 +20,24 @@
       <div class="chips"><span class="chip">HTML</span><span class="chip">CSS</span><span class="chip">Accessibility</span><span class="chip">Performance</span><span class="chip">Playwright</span></div>
       <p class="note">New episode every week. <a class="link">Subscribe</a></p>
   </section>
+  <aside class="code-view" aria-label="Code">
+    <figure><figcaption>style.css<button type="button" data-copy>Copy</button></figcaption><pre><code>:<span class="tk-s">root </span>{<span class="tk-p">
+  --brand</span>:<span class="tk-v"> #e194e5</span>;<span class="tk-p">
+  --brand-rgb</span>:<span class="tk-v"> 225 148 229</span>; <span class="tk-c">/* the same color... again */</span>
+}
+
+<span class="tk-c">/* BEFORE: a second variable with raw channels */</span><span class="tk-s">
+.before </span>:<span class="tk-s">is(.chip, .link) </span>{<span class="tk-p">
+  background</span>:<span class="tk-v"> rgb(var(--brand-rgb) </span><span class="tk-v">/</span><span class="tk-v"> 25%)</span>;<span class="tk-p">
+  border-color</span>:<span class="tk-v"> rgb(var(--brand-rgb) </span><span class="tk-v">/</span><span class="tk-v"> 70%)</span>;
+}
+
+<span class="tk-c">/* AFTER: CSS 2026 */</span><span class="tk-s">
+.after </span>:<span class="tk-s">is(.chip, .link) </span>{<span class="tk-p">
+  background</span>:<span class="tk-v"> alpha(from var(--brand) </span><span class="tk-v">/</span><span class="tk-v"> 25%)</span>;<span class="tk-p">
+  border-color</span>:<span class="tk-v"> alpha(from var(--brand) </span><span class="tk-v">/</span><span class="tk-v"> 70%)</span>;
+}</code></pre></figure>
+  </aside>
   <script src="../shared/stage.js"></script>
 </body>
 </html>

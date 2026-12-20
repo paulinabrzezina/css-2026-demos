@@ -37,3 +37,17 @@ body {
 .info .support { color: var(--ice); }
 .info .warn { color: #ffd23f; }
 .info .warn[hidden] { display: none; }
+
+/* Code view: left column on wide screens, below the demo on small ones */
+.code-view { display: flex; flex-direction: column; gap: 16px; font: 14px/1.6 "JetBrains Mono", Consolas, monospace; }
+.code-view figure { margin: 0; border: 1px solid var(--line); border-radius: 14px; background: #0b1020; overflow: hidden; }
+.code-view figcaption { display: flex; align-items: center; justify-content: space-between; padding: 8px 14px; font: 600 13px "Outfit", sans-serif;
+  color: var(--dim); border-bottom: 1px solid var(--line); letter-spacing: .04em; }
+.code-view button { font: 600 12px "Outfit", sans-serif; color: var(--ice); background: none; border: 1px solid var(--line); border-radius: 8px; padding: 3px 10px; cursor: pointer; }
+.code-view button:hover { border-color: var(--pink); }
+.code-view pre { margin: 0; padding: 14px 16px; overflow: auto; color: #d4d4d4; tab-size: 2; }
+.tk-c { color: #6a9955; } .tk-s { color: #d7ba7d; } .tk-p { color: #9cdcfe; } .tk-v { color: #ce9178; } .tk-a { color: #c586c0; } .tk-k { color: #569cd6; } .tk-str { color: #ce9178; }
+@media (min-width: 1000px) {
+  body.with-code { margin-left: min(560px, 40vw); }
+  .code-view { position: fixed; left: 0; top: 0; bottom: 0; width: min(560px, 40vw); padding: 22px 0 22px 22px; overflow: auto; }
+}

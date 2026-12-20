@@ -8,13 +8,43 @@
   <link rel="stylesheet" href="layout.css">
   <link rel="stylesheet" href="style.css">
 </head>
-<body>
+<body class="with-code">
   <header class="topic"><b>3</b><code>scroll-state(scrolled)</code></header>
   <p class="info"><span class="support">Works in: Chrome 144+</span><span>Scroll down and up inside both phones.</span><span class="warn" data-supports="container-type: scroll-state" hidden>Your browser doesn't support this yet, so the bottom panel looks like the top one.</span><a href="../">All demos</a></p>
   <main class="pair">
     <section class="panel before"><div class="phone"><header>Pauline <em>in</em> Codeland</header><div class="post"><i></i><p></p><p class="s"></p></div><div class="post"><i></i><p></p><p class="s"></p></div><div class="post"><i></i><p></p><p class="s"></p></div><div class="post"><i></i><p></p><p class="s"></p></div><div class="post"><i></i><p></p><p class="s"></p></div><div class="post"><i></i><p></p><p class="s"></p></div><div class="post"><i></i><p></p><p class="s"></p></div><div class="post"><i></i><p></p><p class="s"></p></div><div class="post"><i></i><p></p><p class="s"></p></div><div class="post"><i></i><p></p><p class="s"></p></div><div class="post"><i></i><p></p><p class="s"></p></div><div class="post"><i></i><p></p><p class="s"></p></div></div></section>
     <section class="panel after"><div class="phone"><header>Pauline <em>in</em> Codeland</header><div class="post"><i></i><p></p><p class="s"></p></div><div class="post"><i></i><p></p><p class="s"></p></div><div class="post"><i></i><p></p><p class="s"></p></div><div class="post"><i></i><p></p><p class="s"></p></div><div class="post"><i></i><p></p><p class="s"></p></div><div class="post"><i></i><p></p><p class="s"></p></div><div class="post"><i></i><p></p><p class="s"></p></div><div class="post"><i></i><p></p><p class="s"></p></div><div class="post"><i></i><p></p><p class="s"></p></div><div class="post"><i></i><p></p><p class="s"></p></div><div class="post"><i></i><p></p><p class="s"></p></div><div class="post"><i></i><p></p><p class="s"></p></div></div></section>
   </main>
+  <aside class="code-view" aria-label="Code">
+    <figure><figcaption>style.css<button type="button" data-copy>Copy</button></figcaption><pre><code><span class="tk-s">.phone &gt; header </span>{<span class="tk-p">
+  transition</span>:<span class="tk-v"> translate 0.3s</span>;
+}
+
+<span class="tk-c">/* BEFORE: a class added by JavaScript */</span><span class="tk-s">
+.before .scrolled-down &gt; header </span>{<span class="tk-p">
+  translate</span>:<span class="tk-v"> 0 -100%</span>;
+}
+
+<span class="tk-c">/* AFTER: CSS 2026 */</span><span class="tk-s">
+.after .phone </span>{<span class="tk-p">
+  container-type</span>:<span class="tk-v"> scroll-state</span>;
+}<span class="tk-s">
+
+.after .phone &gt; header </span>{
+  <span class="tk-a">@container</span><span class="tk-s"> scroll-state(scrolled</span>:<span class="tk-v"> bottom) </span>{<span class="tk-p">
+    translate</span>:<span class="tk-v"> 0 -100%</span>;
+  }
+}</code></pre></figure>
+    <figure><figcaption>before.js · the old way<button type="button" data-copy>Copy</button></figcaption><pre><code><span class="tk-c">// BEFORE: listen to scroll and remember the last position</span>
+<span class="tk-k">const</span> phone = document.querySelector(<span class="tk-str">".before .phone"</span>);
+<span class="tk-k">let</span> lastY = 0;
+
+phone.addEventListener(<span class="tk-str">"scroll"</span>, () =&gt; {
+  <span class="tk-k">const</span> y = phone.scrollTop;
+  phone.classList.toggle(<span class="tk-str">"scrolled-down"</span>, y &gt; lastY);
+  lastY = y;
+});</code></pre></figure>
+  </aside>
   <script src="before.js"></script>
   <script src="../shared/stage.js"></script>
 </body>
